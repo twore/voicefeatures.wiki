@@ -1,0 +1,3 @@
+Welcome to the voicefeatures wiki!
+
+This SW is for feature extraction out of a waveform.
